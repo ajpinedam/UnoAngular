@@ -1,0 +1,38 @@
+<Project Sdk="Uno.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net9.0-android;net9.0-ios;net9.0-browserwasm;net9.0-desktop</TargetFrameworks>
+
+    <OutputType>Exe</OutputType>
+    <UnoSingleProject>true</UnoSingleProject>
+
+    <!-- Display name -->
+    <ApplicationTitle>UnoAngular</ApplicationTitle>
+    <!-- App Identifier -->
+    <ApplicationId>com.companyname.unoangular</ApplicationId>
+    <!-- Versions -->
+    <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    <ApplicationVersion>1</ApplicationVersion>
+    <!-- Package Publisher -->
+    <ApplicationPublisher>UnoAngular</ApplicationPublisher>
+    <!-- Package Description -->
+    <Description>UnoAngular powered by Uno Platform.</Description>
+
+    <!--
+      UnoFeatures let's you quickly add and manage implicit package references based on the features you want to use.
+      https://aka.platform.uno/singleproject-features
+    -->
+    <UnoFeatures>
+      SkiaRenderer;
+      WebView;
+    </UnoFeatures>
+  </PropertyGroup>
+
+  <ItemGroup>
+		<!-- <BundleResource Include="Platforms\iOS\Resources\WebContent\index.html" />
+    <BundleResource Include="Platforms\iOS\Resources\WebContent\main.1dfc596476dfee47.js" />
+    <BundleResource Include="Platforms\iOS\Resources\WebContent\polyfills.c40008af11e48cad.js" />
+    <BundleResource Include="Platforms\iOS\Resources\WebContent\runtime.f074ce2aa5d51ee8.js" />
+    <BundleResource Include="Platforms\iOS\Resources\WebContent\styles.ef46db3751d8e999.css" /> -->
+	</ItemGroup>
+
+</Project>
