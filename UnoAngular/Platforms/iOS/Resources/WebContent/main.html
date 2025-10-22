@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Web Content</title>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; padding: 20px; background-color: #f0f8ff; color: #333; }
+        h1 { color: #007aff; }
+        #output { margin-top: 20px; padding: 15px; border: 1px solid #007aff; background-color: #e6f3ff; border-radius: 10px; font-size: 1.1em; }
+    </style>
+</head>
+<body>
+    <h1>Hello from Local HTML!</h1>
+    <p>This content is loaded directly from the iOS Bundle.</p>
+    
+    <div id="output">
+        Loading JavaScript result...
+    </div>
+
+    <!-- Reference the local JavaScript file. -->
+    <script src="./script.js"></script>
+
+    <script>
+        // We rely on the synchronous execution order. 
+        const outputElement = document.getElementById('output');
+        
+        // Final check to prevent any undefined errors
+        if (typeof getJsMessage === 'function') {
+             outputElement.innerText = getJsMessage();
+        } else {
+             // If we still hit this, it confirms the file load failed. 
+             outputElement.innerText = 'Error: External JS function not available!';
+             console.error('External script "./script.js" failed to load or define the global function. Double-check file name and Xcode bundle inclusion.');
+        }
+    </script>
+</body>
+</html>

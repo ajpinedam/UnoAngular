@@ -1,4 +1,5 @@
-document.getElementById('testDiv').style.backgroundColor = 'green';
+//Setting the class name to apply styles to validate script execution
+document.getElementById('testDiv').className = 'divi';
 
 document.getElementById('testDiv').addEventListener('click', function() {
     alert('Div clicked!');
